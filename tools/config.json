@@ -1,0 +1,33 @@
+{
+ "n": 4761,
+ "name": "Theatre Comedy Organizer",
+ "function": "theatre comedy organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffadad",
+ "layout": "spotlight",
+ "port": 47610,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  30.0,
+  3.75,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (comic scenes)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"38\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\"/><circle cx=\"46\" cy=\"50\" r=\"5\" fill=\"#ffadad\"/><circle cx=\"74\" cy=\"50\" r=\"5\" fill=\"#ffadad\"/><path d=\"M40 70 q20 18 40 0\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
